@@ -9,6 +9,7 @@ import {
 } from '../lib/store';
 import { confetti, openSheet, sheetOpen, toast } from '../lib/ui';
 import { Icon } from '../components/common';
+import { InstallBanner } from '../components/install';
 import { FundForm, PickItem, ProjectForm } from '../components/sheets';
 import type { Expense, Fund, Income, Project } from '../lib/types';
 
@@ -160,6 +161,7 @@ function AddForm({ draft, editing }: { draft: Signal<Draft>; editing?: Editing }
 
   return (
     <section class={`add ${isIncome ? 'income' : ''}`}>
+      {!editing && <InstallBanner />}
       <header class="add-head">
         {editing ? (
           <>

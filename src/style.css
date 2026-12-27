@@ -202,6 +202,18 @@ h2 { font-size: 18px; }
 .add-actions { display: flex; gap: 8px; margin-top: 10px; }
 .add-actions .btn-primary { flex: 1; padding: 15px; font-size: 18px; }
 
+/* ---------- install ---------- */
+.install-banner {
+  display: flex; align-items: center; gap: 8px; margin-bottom: 10px; padding: 6px 6px 6px 14px;
+  background: var(--surface); box-shadow: var(--shadow); border-radius: 18px;
+}
+.install-banner span { flex: 1; min-width: 0; font-size: 14px; line-height: 1.25; }
+.install-close { width: 36px; height: 36px; display: grid; place-items: center; color: var(--muted); flex: none; }
+.install-close svg { width: 18px; height: 18px; }
+.steps { margin: 0; padding-left: 22px; }
+.steps li { padding: 6px 0 6px 4px; }
+.steps svg { width: 18px; height: 18px; vertical-align: -3px; }
+
 /* ---------- pages ---------- */
 .page { padding: 14px 0 24px; }
 .page-head { display: flex; align-items: center; gap: 12px; justify-content: space-between; margin: 4px 0 16px; min-height: 44px; }

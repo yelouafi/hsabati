@@ -65,6 +65,8 @@ export type Settings = {
   lastFundId?: string | null;
   lastBackupAt?: number;
   backupCount?: number;
+  /** The "install the app" banner was closed (still offered in the settings). */
+  installDismissed?: boolean;
 };
 
 export type Backup = {

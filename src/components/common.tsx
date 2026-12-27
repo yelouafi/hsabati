@@ -12,6 +12,8 @@ export const Icon = {
   edit: () => <Svg><path d="M4 20h4L19 9l-4-4L4 16z" /><path d="M13.5 6.5l4 4" /></Svg>,
   calendar: () => <Svg><rect x="4" y="5.5" width="16" height="14" rx="3" /><path d="M8 3.5v4M16 3.5v4M4 10h16" /></Svg>,
   del: () => <Svg><path d="M9 6h10a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H9l-6-6z" /><path d="M12 10l4 4M16 10l-4 4" /></Svg>,
+  close: () => <Svg><path d="M6 6l12 12M18 6L6 18" /></Svg>,
+  share: () => <Svg><path d="M12 15V3.5M8 7l4-3.5L16 7" /><path d="M8 10.5H6v10h12v-10h-2" /></Svg>,
   plus: () => <Svg><path d="M12 5v14M5 12h14" /></Svg>,
   pie: () => <Svg><circle cx="12" cy="12" r="8" /><path d="M12 4a8 8 0 0 1 8 8h-8z" /></Svg>,
   heart: () => <Svg><path d="M12 20.5s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.9c0 5.4-7.5 10-7.5 10z" /></Svg>,

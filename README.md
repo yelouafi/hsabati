@@ -34,9 +34,14 @@ et garde les données sur le téléphone.
 ## Installation sur Android
 
 1. Ouvrir l'adresse de l'app dans **Chrome**.
-2. Menu ⋮ → **Installer l'application** (ou « Ajouter à l'écran d'accueil »).
+2. Toucher **Installer** en haut de l'écran (ou dans *Réglages*). Le bouton
+   n'apparaît que si l'app n'est pas déjà installée ; sinon : menu ⋮ →
+   **Installer l'application**.
 3. L'icône apparaît sur l'écran d'accueil. Un appui long dessus donne un raccourci
    « Nouvelle dépense ».
+
+Sur iPhone (Safari) et Firefox Android, le navigateur ne permet pas d'ouvrir
+l'installation depuis l'app : le même bouton affiche les étapes à suivre.
 
 ## Développement
 

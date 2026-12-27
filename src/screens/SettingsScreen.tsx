@@ -4,6 +4,7 @@ import {
 } from '../lib/store';
 import { exportBackup, openSheet, shareOrDownload, toast } from '../lib/ui';
 import { plural } from '../components/common';
+import { InstallCard } from '../components/install';
 import { ImportNotes } from '../components/sheets';
 import type { Backup, Theme } from '../lib/types';
 
@@ -66,6 +67,8 @@ export function SettingsScreen() {
   return (
     <section class="page">
       <header class="page-head"><h1>Réglages</h1></header>
+
+      <InstallCard />
 
       <div class="card block">
         <h2>Couleur de l'app</h2>
